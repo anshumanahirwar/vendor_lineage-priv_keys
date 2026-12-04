@@ -5,7 +5,7 @@
 ```bash
 git clone https://github.com/anshumanahirwar/vendor_lineage-priv_keys.git vendor/lineage-priv/keys
 ```
-## Put this in your lineage_codename.mk
+## Put this in your device.mk
 ```bash
 -include vendor/lineage-priv/keys/keys.mk
 ```
